@@ -7,7 +7,7 @@
 // FOTOS: por ahora son fotos de EJEMPLO de Unsplash (internet).
 // Se reemplazarán por tus fotos reales, guardadas en:
 //   trabajos → img/trabajos/   ej. imagen: "img/trabajos/cocina-01.jpg"
-//   muebles  → img/muebles/    ej. imagen: "img/muebles/closet-01.jpg"
+//   herrajes → img/herrajes/   ej. imagen: "img/herrajes/bisagra.jpg"
 //   melaminas→ img/melaminas/  ej. imagen: "img/melaminas/nogal.jpg"
 // Si una foto no carga (sin internet), se muestra un fondo de color.
 // =========================================================
@@ -19,27 +19,21 @@ const INTEGRA_DATA = {
   contacto: {
     whatsapp: "527776103610",          // con 52 (México), sin espacios ni +
     telefonoVisible: "777 610 3610",
-    correo: "",                        // ej. "contacto@integra.mx" (vacío = no se muestra)
-    horario: "Lunes a viernes 9:00 – 18:00 · Sábado 9:00 – 14:00 (EJEMPLO)",
+    correo: "integra.cocinas.2020@gmail.com",   // vacío = no se muestra
+    horario: "Lunes a viernes de 9:00 AM a 6:00 PM. Sábados de 9:00 AM a 1:00 PM (solo consultas por WhatsApp)",
     mensajeWhatsApp: "Hola Integra, me interesa cotizar una cocina integral.",
   },
 
-  // ---------- Cifras (EJEMPLO: reemplazar con datos reales) ----------
+  // ---------- Cifras ----------
   cifras: [
     { numero: 500, sufijo: "+", etiqueta: "Trabajos realizados" },
-    { numero: 10,  sufijo: "",  etiqueta: "Años de experiencia" },
+    { numero: 6,   sufijo: "",  etiqueta: "Años de experiencia" },
     { numero: 5,   sufijo: "",  etiqueta: "Estados atendidos" },
-    { numero: 98,  sufijo: "%", etiqueta: "Clientes satisfechos" },
   ],
 
   // ---------- Galería de trabajos realizados (EJEMPLO) ----------
   trabajos: [
-    { imagen: U("photo-1556911220-bff31c812dba"), titulo: "Cocina con isla",      lugar: "Cuernavaca, Morelos",  descripcion: "Isla central con barra para desayunar y cubierta de cuarzo.",
-      // Modelo 3D (Gaussian Splat). Opcional: si un trabajo no tiene, no sale el botón "Ver en 3D".
-      modelo3d: "models/cocina.splat",
-      // vista3d: vista inicial y límites de giro (ajustados para este modelo; normalmente no se tocan)
-      vista3d: { objetivo: [0, 0.05, 0.36], camara: [-2.11, 0.4, 1.51], rotacion: [-90, 0, 0],
-                 giroHorizontal: 18, giroVertical: 15, zoomMin: 0.55, zoomMax: 1.25 } },
+    { imagen: U("photo-1556911220-bff31c812dba"), titulo: "Cocina con isla",      lugar: "Cuernavaca, Morelos",  descripcion: "Isla central con barra para desayunar y cubierta de cuarzo." },
     { imagen: U("photo-1588854337236-6889d631faa8"), titulo: "Cocina en L",          lugar: "Ciudad de México",     descripcion: "Gabinetes en tono oscuro con cubierta de mármol y piso de madera." },
     { imagen: U("photo-1556912173-3bb406ef7e77"), titulo: "Cocina abierta",       lugar: "Jiutepec, Morelos",    descripcion: "Integrada al comedor, con acabados en madera nogal." },
     { imagen: U("photo-1484154218962-a197022b5858"), titulo: "Cocina moderna",    lugar: "Estado de México",     descripcion: "Diseño minimalista con iluminación LED bajo gabinete." },
@@ -67,17 +61,19 @@ const INTEGRA_DATA = {
     { nombre: "Negro",          tipo: "Lisos",   acabado: "Brillo",      color: "#1E1E1F" },
   ],
 
-  // ---------- Muebles (EJEMPLO) ----------
-  muebles: [
-    { imagen: U("photo-1614631446501-abcf76949eca"), titulo: "Clósets y vestidores",       descripcion: "Cajones, entrepaños y colgadores a tu medida." },
-    { imagen: U("photo-1593696140826-c58b021acf8b"), titulo: "Centros de entretenimiento", descripcion: "Mueble para TV con cables ocultos y repisas." },
-    { imagen: U("photo-1620626011761-996317b8d101"),    titulo: "Muebles de baño",            descripcion: "Gabinetes resistentes a la humedad." },
-    { imagen: U("photo-1518455027359-f3f8164ba6bd"), titulo: "Oficinas y libreros",        descripcion: "Escritorios y almacenamiento para trabajar en casa." },
-    { imagen: U("photo-1556909172-54557c7e4fb7"),    titulo: "Alacenas",                   descripcion: "Despensas organizadas, con extraíbles y puertas altas." },
+  // ---------- Herrajes (PROVISIONAL: faltan las fotos reales) ----------
+  // Cuando lleguen las fotos, guárdalas en img/herrajes/ y pon ej. imagen: "img/herrajes/bisagra.jpg"
+  // Sin imagen se muestra un recuadro de color.
+  herrajes: [
+    { imagen: "", titulo: "Bisagras de cierre suave",  descripcion: "Las puertas cierran despacio y sin golpes." },
+    { imagen: "", titulo: "Correderas para cajones",   descripcion: "Cajones que abren completos y se deslizan suave." },
+    { imagen: "", titulo: "Jaladeras y perfiles",      descripcion: "Acabados que combinan con el estilo de tu cocina." },
+    { imagen: "", titulo: "Accesorios extraíbles",     descripcion: "Organizadores, especieros y esquineros para aprovechar el espacio." },
+    { imagen: "", titulo: "Pistones y elevables",      descripcion: "Puertas altas que suben y se sostienen solas." },
   ],
 
-  // ---------- Zonas donde trabajamos (EJEMPLO: confirmar) ----------
-  zonas: ["Morelos", "Ciudad de México", "Estado de México", "Guerrero", "Puebla"],
+  // ---------- Zonas donde trabajamos ----------
+  zonas: ["Morelos", "CDMX", "Pachuca", "Acapulco", "Estado de México"],
 
   // ---------- Opiniones de clientes (EJEMPLO) ----------
   testimonios: [

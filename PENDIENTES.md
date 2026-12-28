@@ -3,13 +3,13 @@
 Marca cada punto con [x] cuando lo tengas.
 
 ## 1. Cifras
-- [ ] Número de trabajos realizados (aproximado está bien, ej. "300+")
-- [ ] Años de experiencia (o año en que empezó la empresa)
-- [ ] Número de estados donde han trabajado
-- [ ] % de clientes satisfechos, o el número de clientes atendidos (si no hay dato, se cambia por otra cifra)
+- [x] Número de trabajos realizados: 500+
+- [x] Años de experiencia: 6
+- [x] Número de estados donde han trabajado: 5
+- [x] % de clientes satisfechos: se quitó de la página
 
 ## 2. Zonas donde trabajan
-- [ ] Lista de estados donde trabajan
+- [x] Zonas: Morelos, CDMX, Pachuca, Acapulco, Estado de México
 - [ ] ¿Cobran viáticos fuera de su estado? ¿Hay ciudades principales que quieran mencionar?
 
 ## 3. Fotos de trabajos realizados (8 a 12 para empezar)
@@ -27,17 +27,18 @@ Por cada foto:
 - [ ] Foto de cada muestra (de frente, con luz natural) o el catálogo en PDF del proveedor
 - [ ] ¿Manejan otros materiales? (MDF, alto brillo, cubiertas de granito/cuarzo, herrajes de cierre suave)
 
-## 5. Muebles
+## 5. Herrajes (la sección Muebles se quitó; los muebles van en Trabajos realizados)
+- [ ] Fotos de los herrajes que usan, con su nombre
 - [ ] ¿Qué muebles hacen además de cocinas? (clósets, vestidores, centros de entretenimiento, baños, oficinas, alacenas, otros)
 - [ ] 1 a 3 fotos de cada tipo
 - [ ] Una frase corta de cada uno
 
 ## 6. Contacto
-- [ ] Confirmar WhatsApp 777 610 3610
+- [x] Confirmar WhatsApp 777 610 3610
 - [ ] Teléfono fijo (si hay)
-- [ ] Correo electrónico
-- [ ] Horario de atención (días y horas)
-- [ ] Dirección del taller o showroom y link de Google Maps (si quieren mostrarlo)
+- [x] Correo electrónico: integra.cocinas.2020@gmail.com
+- [x] Horario de atención (días y horas)
+- [x] Dirección del taller: no se muestra en la página
 - [ ] Mensaje que quieren que llegue prellenado en WhatsApp (actual: "Hola Integra, me interesa cotizar una cocina integral.")
 
 ## 7. Redes sociales
